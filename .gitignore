@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Model Files
+*.pth
+
+# OS
+.DS_Store
+
+.streamlit/
+secrets.toml
+
+utils/auth.pyc
